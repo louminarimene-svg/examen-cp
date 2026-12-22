@@ -1,0 +1,8 @@
+"Classification","Target","Shorthand","Prediction","Probability"
+"Organ toxicity","Hepatotoxicity","dili","Inactive","0.50"
+"Organ toxicity","Nephrotoxicity","nephro","Active","0.72"
+"Organ toxicity","Cardiotoxicity","cardio","Inactive","0.84"
+"Toxicity end points","Carcinogenicity","carcino","Active","0.54"
+"Toxicity end points","Immunotoxicity","immuno","Inactive","0.50"
+"Toxicity end points","Mutagenicity","mutagen","Inactive","0.82"
+"Toxicity end points","Cytotoxicity","cyto","Inactive","0.81"
